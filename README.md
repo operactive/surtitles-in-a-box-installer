@@ -2,11 +2,15 @@
 
 **Professional surtitles software for live opera and theatre performances**
 
-**Current Version: 1.3.1**
+**Current Version: 1.3.2**
 
 ## Download
 
 Download the latest installer from the [Releases](https://github.com/operactive/surtitles-in-a-box-installer/releases) page.
+
+## What's New in v1.3.2
+
+- **Bug Fix** - A Monthly or Annual subscription keeps working after the free trial and after each renewal
 
 ## What's New in v1.3.1
 
