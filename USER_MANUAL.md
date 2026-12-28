@@ -88,7 +88,7 @@ When you first open Surtitles-in-a-box, you'll see the **Entry Code Screen**.
 
 ### Entering Your License Key
 
-1. Enter your license key exactly as shown in your purchase confirmation email from Lemon Squeezy
+1. Enter your license key exactly as shown in the email with your license key
 2. Check **"Remember this device"** if you want to skip this step next time
 3. Click **Unlock**
 
@@ -877,7 +877,7 @@ Access profile management through the output configuration modal:
 ## License Key Issues
 
 **"Invalid license key"**
-- Verify you entered the key exactly as shown in your purchase confirmation email
+- Verify you entered the key exactly as shown in the email with your license key
 - Copy and paste the key to avoid typos
 - Check you're using the key for the correct product
 
